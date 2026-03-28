@@ -1,0 +1,415 @@
+{
+  "analysis_date": "2026-03-27T20:23:11.188467",
+  "neighborhoods": [
+    {
+      "neighborhood": "Accra Central",
+      "tier": "central",
+      "average_price": 587.89,
+      "category_breakdown": {
+        "Housing": 4497.76,
+        "Food": 11.23,
+        "Transportation": 10.24,
+        "Utilities": 69.27,
+        "Healthcare": 152.6,
+        "Entertainment": 62.37,
+        "Education": 897.82,
+        "Shopping": 142.56
+      }
+    },
+    {
+      "neighborhood": "Achimota",
+      "tier": "mid-range",
+      "average_price": 517.29,
+      "category_breakdown": {
+        "Housing": 3963.42,
+        "Food": 9.83,
+        "Transportation": 9.03,
+        "Utilities": 61.31,
+        "Healthcare": 132.73,
+        "Entertainment": 55.44,
+        "Education": 784.9,
+        "Shopping": 125.42
+      }
+    },
+    {
+      "neighborhood": "Adenta",
+      "tier": "affordable",
+      "average_price": 412.63,
+      "category_breakdown": {
+        "Housing": 3163.57,
+        "Food": 7.82,
+        "Transportation": 7.18,
+        "Utilities": 48.66,
+        "Healthcare": 105.98,
+        "Entertainment": 44.07,
+        "Education": 624.36,
+        "Shopping": 100.09
+      }
+    },
+    {
+      "neighborhood": "Ashaiman",
+      "tier": "affordable",
+      "average_price": 400.45,
+      "category_breakdown": {
+        "Housing": 3067.28,
+        "Food": 7.62,
+        "Transportation": 6.97,
+        "Utilities": 46.77,
+        "Healthcare": 103.4,
+        "Entertainment": 42.62,
+        "Education": 609.15,
+        "Shopping": 96.87
+      }
+    },
+    {
+      "neighborhood": "Cantonments",
+      "tier": "premium",
+      "average_price": 794.14,
+      "category_breakdown": {
+        "Housing": 6088.35,
+        "Food": 15.14,
+        "Transportation": 13.84,
+        "Utilities": 93.92,
+        "Healthcare": 203.2,
+        "Entertainment": 84.77,
+        "Education": 1203.54,
+        "Shopping": 191.25
+      }
+    },
+    {
+      "neighborhood": "Dansoman",
+      "tier": "mid-range",
+      "average_price": 498.81,
+      "category_breakdown": {
+        "Housing": 3821.41,
+        "Food": 9.54,
+        "Transportation": 8.72,
+        "Utilities": 59.32,
+        "Healthcare": 129.02,
+        "Entertainment": 53.37,
+        "Education": 755.69,
+        "Shopping": 121.22
+      }
+    },
+    {
+      "neighborhood": "Kasoa",
+      "tier": "affordable",
+      "average_price": 380.85,
+      "category_breakdown": {
+        "Housing": 2915.1,
+        "Food": 7.3,
+        "Transportation": 6.72,
+        "Utilities": 45.04,
+        "Healthcare": 99.13,
+        "Entertainment": 40.73,
+        "Education": 578.9,
+        "Shopping": 92.71
+      }
+    },
+    {
+      "neighborhood": "Madina",
+      "tier": "affordable",
+      "average_price": 423.05,
+      "category_breakdown": {
+        "Housing": 3238.01,
+        "Food": 8.06,
+        "Transportation": 7.42,
+        "Utilities": 49.62,
+        "Healthcare": 109.02,
+        "Entertainment": 45.2,
+        "Education": 645.73,
+        "Shopping": 102.15
+      }
+    },
+    {
+      "neighborhood": "Osu",
+      "tier": "premium",
+      "average_price": 822.61,
+      "category_breakdown": {
+        "Housing": 6306.74,
+        "Food": 15.71,
+        "Transportation": 14.45,
+        "Utilities": 96.56,
+        "Healthcare": 211.39,
+        "Entertainment": 88.04,
+        "Education": 1245.0,
+        "Shopping": 198.98
+      }
+    },
+    {
+      "neighborhood": "Tema",
+      "tier": "affordable",
+      "average_price": 442.04,
+      "category_breakdown": {
+        "Housing": 3389.09,
+        "Food": 8.38,
+        "Transportation": 7.73,
+        "Utilities": 52.14,
+        "Healthcare": 112.92,
+        "Entertainment": 47.18,
+        "Education": 668.51,
+        "Shopping": 108.11
+      }
+    }
+  ],
+  "categories": [
+    {
+      "category": "Education",
+      "average_price": 801.36,
+      "min_price": 30.33,
+      "max_price": 3899.79,
+      "std_deviation": 966.57,
+      "trend_percent": -4.93,
+      "num_items": 4
+    },
+    {
+      "category": "Entertainment",
+      "average_price": 56.38,
+      "min_price": 4.7,
+      "max_price": 315.89,
+      "std_deviation": 69.09,
+      "trend_percent": -4.29,
+      "num_items": 5
+    },
+    {
+      "category": "Food",
+      "average_price": 10.07,
+      "min_price": 1.5,
+      "max_price": 44.48,
+      "std_deviation": 8.17,
+      "trend_percent": -4.47,
+      "num_items": 10
+    },
+    {
+      "category": "Healthcare",
+      "average_price": 135.94,
+      "min_price": 27.11,
+      "max_price": 482.36,
+      "std_deviation": 98.76,
+      "trend_percent": -4.5,
+      "num_items": 4
+    },
+    {
+      "category": "Housing",
+      "average_price": 4045.07,
+      "min_price": 1321.03,
+      "max_price": 12056.35,
+      "std_deviation": 2210.84,
+      "trend_percent": -4.37,
+      "num_items": 4
+    },
+    {
+      "category": "Shopping",
+      "average_price": 127.94,
+      "min_price": 23.56,
+      "max_price": 401.65,
+      "std_deviation": 80.65,
+      "trend_percent": -4.5,
+      "num_items": 4
+    },
+    {
+      "category": "Transportation",
+      "average_price": 9.23,
+      "min_price": 0.89,
+      "max_price": 39.43,
+      "std_deviation": 8.17,
+      "trend_percent": -4.05,
+      "num_items": 5
+    },
+    {
+      "category": "Utilities",
+      "average_price": 62.26,
+      "min_price": 1.48,
+      "max_price": 231.61,
+      "std_deviation": 55.21,
+      "trend_percent": -4.4,
+      "num_items": 4
+    }
+  ],
+  "affordability": [
+    {
+      "neighborhood": "Accra Central",
+      "estimated_monthly_cost": 22845.11,
+      "affordability_ratio": 652.72,
+      "affordable": "No"
+    },
+    {
+      "neighborhood": "Achimota",
+      "estimated_monthly_cost": 20111.92,
+      "affordability_ratio": 574.63,
+      "affordable": "No"
+    },
+    {
+      "neighborhood": "Adenta",
+      "estimated_monthly_cost": 16017.5,
+      "affordability_ratio": 457.64,
+      "affordable": "No"
+    },
+    {
+      "neighborhood": "Ashaiman",
+      "estimated_monthly_cost": 15503.99,
+      "affordability_ratio": 442.97,
+      "affordable": "No"
+    },
+    {
+      "neighborhood": "Cantonments",
+      "estimated_monthly_cost": 30801.78,
+      "affordability_ratio": 880.05,
+      "affordable": "No"
+    },
+    {
+      "neighborhood": "Dansoman",
+      "estimated_monthly_cost": 19452.55,
+      "affordability_ratio": 555.79,
+      "affordable": "No"
+    },
+    {
+      "neighborhood": "Kasoa",
+      "estimated_monthly_cost": 14849.65,
+      "affordability_ratio": 424.28,
+      "affordable": "No"
+    },
+    {
+      "neighborhood": "Madina",
+      "estimated_monthly_cost": 16394.76,
+      "affordability_ratio": 468.42,
+      "affordable": "No"
+    },
+    {
+      "neighborhood": "Osu",
+      "estimated_monthly_cost": 31899.2,
+      "affordability_ratio": 911.41,
+      "affordable": "No"
+    },
+    {
+      "neighborhood": "Tema",
+      "estimated_monthly_cost": 17167.7,
+      "affordability_ratio": 490.51,
+      "affordable": "No"
+    }
+  ],
+  "tiers": [
+    {
+      "tier": "premium",
+      "average_price": 808.37,
+      "neighborhoods": [
+        "Osu",
+        "Cantonments"
+      ],
+      "num_neighborhoods": 2
+    },
+    {
+      "tier": "mid-range",
+      "average_price": 508.05,
+      "neighborhoods": [
+        "Dansoman",
+        "Achimota"
+      ],
+      "num_neighborhoods": 2
+    },
+    {
+      "tier": "central",
+      "average_price": 587.89,
+      "neighborhoods": [
+        "Accra Central"
+      ],
+      "num_neighborhoods": 1
+    },
+    {
+      "tier": "affordable",
+      "average_price": 411.8,
+      "neighborhoods": [
+        "Tema",
+        "Madina",
+        "Adenta",
+        "Ashaiman",
+        "Kasoa"
+      ],
+      "num_neighborhoods": 5
+    }
+  ],
+  "seasonal": [
+    {
+      "month": 1,
+      "month_name": "January",
+      "average_price": 523.91
+    },
+    {
+      "month": 2,
+      "month_name": "February",
+      "average_price": 545.9
+    },
+    {
+      "month": 3,
+      "month_name": "March",
+      "average_price": 560.4
+    },
+    {
+      "month": 4,
+      "month_name": "April",
+      "average_price": 567.45
+    },
+    {
+      "month": 5,
+      "month_name": "May",
+      "average_price": 563.59
+    },
+    {
+      "month": 6,
+      "month_name": "June",
+      "average_price": 548.59
+    },
+    {
+      "month": 7,
+      "month_name": "July",
+      "average_price": 526.76
+    },
+    {
+      "month": 8,
+      "month_name": "August",
+      "average_price": 508.58
+    },
+    {
+      "month": 9,
+      "month_name": "September",
+      "average_price": 492.41
+    },
+    {
+      "month": 10,
+      "month_name": "October",
+      "average_price": 488.48
+    },
+    {
+      "month": 11,
+      "month_name": "November",
+      "average_price": 496.99
+    },
+    {
+      "month": 12,
+      "month_name": "December",
+      "average_price": 512.6
+    }
+  ],
+  "recommendations": [
+    {
+      "title": "Neighborhood Selection Strategy",
+      "description": "Choose affordable neighborhoods (Tema, Madina, Adenta) to save 49.1% on costs",
+      "impact": "High"
+    },
+    {
+      "title": "Budget Prioritization",
+      "description": "Housing is the largest expense. Consider shared accommodation or suburbs.",
+      "impact": "High"
+    },
+    {
+      "title": "Seasonal Budget Planning",
+      "description": "Q4 is -10.8% more expensive. Plan accordingly.",
+      "impact": "Medium"
+    },
+    {
+      "title": "Cost Optimization Tips",
+      "description": "Use public transport, shop at local markets, and negotiate rent.",
+      "impact": "Medium"
+    }
+  ]
+}

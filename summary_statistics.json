@@ -1,0 +1,149 @@
+{
+  "total_records": 9600,
+  "neighborhoods": [
+    "Osu",
+    "Cantonments",
+    "Accra Central",
+    "Tema",
+    "Madina",
+    "Adenta",
+    "Dansoman",
+    "Achimota",
+    "Ashaiman",
+    "Kasoa"
+  ],
+  "categories": [
+    "Housing",
+    "Food",
+    "Transportation",
+    "Utilities",
+    "Healthcare",
+    "Entertainment",
+    "Education",
+    "Shopping"
+  ],
+  "date_range": {
+    "start": "2023-01-01",
+    "end": "2024-12-01"
+  },
+  "price_statistics": {
+    "overall": {
+      "min": 0.89,
+      "max": 12056.35,
+      "mean": 527.9742697916666,
+      "median": 32.825
+    },
+    "by_neighborhood": {
+      "Osu": {
+        "mean": 822.6071979166667,
+        "median": 56.655,
+        "min": 1.93,
+        "max": 12056.35
+      },
+      "Cantonments": {
+        "mean": 794.1375104166667,
+        "median": 54.205,
+        "min": 1.8,
+        "max": 11362.88
+      },
+      "Accra Central": {
+        "mean": 587.8866770833333,
+        "median": 40.875,
+        "min": 1.38,
+        "max": 8547.18
+      },
+      "Tema": {
+        "mean": 442.03542708333333,
+        "median": 30.755000000000003,
+        "min": 1.02,
+        "max": 6355.75
+      },
+      "Madina": {
+        "mean": 423.04563541666664,
+        "median": 29.09,
+        "min": 1.02,
+        "max": 6169.29
+      },
+      "Adenta": {
+        "mean": 412.6280416666667,
+        "median": 28.43,
+        "min": 0.96,
+        "max": 6055.87
+      },
+      "Dansoman": {
+        "mean": 498.81242708333326,
+        "median": 34.64,
+        "min": 1.17,
+        "max": 7088.27
+      },
+      "Achimota": {
+        "mean": 517.2938437500001,
+        "median": 35.82,
+        "min": 1.24,
+        "max": 7509.48
+      },
+      "Ashaiman": {
+        "mean": 400.449625,
+        "median": 27.38,
+        "min": 0.93,
+        "max": 5782.17
+      },
+      "Kasoa": {
+        "mean": 380.84631249999995,
+        "median": 26.17,
+        "min": 0.89,
+        "max": 5439.76
+      }
+    },
+    "by_category": {
+      "Housing": {
+        "mean": 4045.0725208333333,
+        "median": 3326.545,
+        "min": 1321.03,
+        "max": 12056.35
+      },
+      "Food": {
+        "mean": 10.065304166666666,
+        "median": 7.295,
+        "min": 1.5,
+        "max": 44.48
+      },
+      "Transportation": {
+        "mean": 9.230675,
+        "median": 6.975,
+        "min": 0.89,
+        "max": 39.43
+      },
+      "Utilities": {
+        "mean": 62.26203124999999,
+        "median": 53.905,
+        "min": 1.48,
+        "max": 231.61
+      },
+      "Healthcare": {
+        "mean": 135.93714583333332,
+        "median": 106.22,
+        "min": 27.11,
+        "max": 482.36
+      },
+      "Entertainment": {
+        "mean": 56.37864166666666,
+        "median": 28.47,
+        "min": 4.7,
+        "max": 315.89
+      },
+      "Education": {
+        "mean": 801.3597708333334,
+        "median": 354.66,
+        "min": 30.33,
+        "max": 3899.79
+      },
+      "Shopping": {
+        "mean": 127.93632291666667,
+        "median": 111.255,
+        "min": 23.56,
+        "max": 401.65
+      }
+    }
+  }
+}

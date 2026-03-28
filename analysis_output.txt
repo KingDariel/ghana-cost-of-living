@@ -1,0 +1,330 @@
+
+================================================================================
+🇬🇭 GHANA COST OF LIVING - COMPREHENSIVE ANALYSIS
+================================================================================
+Analysis Date: 2026-03-27 20:23:11
+
+📊 Dataset Summary:
+   • Total Records: 9,600
+   • Neighborhoods: 10
+   • Categories: 8
+   • Date Range: 2023-01-01 to 2024-12-01
+
+================================================================================
+🏘️  NEIGHBORHOOD COST ANALYSIS
+================================================================================
+
+📍 ACCRA CENTRAL (Central)
+   Average Price: GHS 587.89
+   Category Breakdown:
+      • Housing: GHS 4497.76
+      • Education: GHS 897.82
+      • Healthcare: GHS 152.60
+      • Shopping: GHS 142.56
+      • Utilities: GHS 69.27
+      • Entertainment: GHS 62.37
+      • Food: GHS 11.23
+      • Transportation: GHS 10.24
+
+📍 ACHIMOTA (Mid-Range)
+   Average Price: GHS 517.29
+   Category Breakdown:
+      • Housing: GHS 3963.42
+      • Education: GHS 784.90
+      • Healthcare: GHS 132.73
+      • Shopping: GHS 125.42
+      • Utilities: GHS 61.31
+      • Entertainment: GHS 55.44
+      • Food: GHS 9.83
+      • Transportation: GHS 9.03
+
+📍 ADENTA (Affordable)
+   Average Price: GHS 412.63
+   Category Breakdown:
+      • Housing: GHS 3163.57
+      • Education: GHS 624.36
+      • Healthcare: GHS 105.98
+      • Shopping: GHS 100.09
+      • Utilities: GHS 48.66
+      • Entertainment: GHS 44.07
+      • Food: GHS 7.82
+      • Transportation: GHS 7.18
+
+📍 ASHAIMAN (Affordable)
+   Average Price: GHS 400.45
+   Category Breakdown:
+      • Housing: GHS 3067.28
+      • Education: GHS 609.15
+      • Healthcare: GHS 103.40
+      • Shopping: GHS 96.87
+      • Utilities: GHS 46.77
+      • Entertainment: GHS 42.62
+      • Food: GHS 7.62
+      • Transportation: GHS 6.97
+
+📍 CANTONMENTS (Premium)
+   Average Price: GHS 794.14
+   Category Breakdown:
+      • Housing: GHS 6088.35
+      • Education: GHS 1203.54
+      • Healthcare: GHS 203.20
+      • Shopping: GHS 191.25
+      • Utilities: GHS 93.92
+      • Entertainment: GHS 84.77
+      • Food: GHS 15.14
+      • Transportation: GHS 13.84
+
+📍 DANSOMAN (Mid-Range)
+   Average Price: GHS 498.81
+   Category Breakdown:
+      • Housing: GHS 3821.41
+      • Education: GHS 755.69
+      • Healthcare: GHS 129.02
+      • Shopping: GHS 121.22
+      • Utilities: GHS 59.32
+      • Entertainment: GHS 53.37
+      • Food: GHS 9.54
+      • Transportation: GHS 8.72
+
+📍 KASOA (Affordable)
+   Average Price: GHS 380.85
+   Category Breakdown:
+      • Housing: GHS 2915.10
+      • Education: GHS 578.90
+      • Healthcare: GHS 99.13
+      • Shopping: GHS 92.71
+      • Utilities: GHS 45.04
+      • Entertainment: GHS 40.73
+      • Food: GHS 7.30
+      • Transportation: GHS 6.72
+
+📍 MADINA (Affordable)
+   Average Price: GHS 423.05
+   Category Breakdown:
+      • Housing: GHS 3238.01
+      • Education: GHS 645.73
+      • Healthcare: GHS 109.02
+      • Shopping: GHS 102.15
+      • Utilities: GHS 49.62
+      • Entertainment: GHS 45.20
+      • Food: GHS 8.06
+      • Transportation: GHS 7.42
+
+📍 OSU (Premium)
+   Average Price: GHS 822.61
+   Category Breakdown:
+      • Housing: GHS 6306.74
+      • Education: GHS 1245.00
+      • Healthcare: GHS 211.39
+      • Shopping: GHS 198.98
+      • Utilities: GHS 96.56
+      • Entertainment: GHS 88.04
+      • Food: GHS 15.71
+      • Transportation: GHS 14.45
+
+📍 TEMA (Affordable)
+   Average Price: GHS 442.04
+   Category Breakdown:
+      • Housing: GHS 3389.09
+      • Education: GHS 668.51
+      • Healthcare: GHS 112.92
+      • Shopping: GHS 108.11
+      • Utilities: GHS 52.14
+      • Entertainment: GHS 47.18
+      • Food: GHS 8.38
+      • Transportation: GHS 7.73
+
+================================================================================
+📊 CATEGORY COST ANALYSIS
+================================================================================
+
+💰 EDUCATION
+   Average Price: GHS 801.36
+   Price Range: GHS 30.33 - GHS 3899.79
+   Std Deviation: GHS 966.57
+   Trend: 📉 -4.93%
+   Items Tracked: 4
+
+💰 ENTERTAINMENT
+   Average Price: GHS 56.38
+   Price Range: GHS 4.70 - GHS 315.89
+   Std Deviation: GHS 69.09
+   Trend: 📉 -4.29%
+   Items Tracked: 5
+
+💰 FOOD
+   Average Price: GHS 10.07
+   Price Range: GHS 1.50 - GHS 44.48
+   Std Deviation: GHS 8.17
+   Trend: 📉 -4.47%
+   Items Tracked: 10
+
+💰 HEALTHCARE
+   Average Price: GHS 135.94
+   Price Range: GHS 27.11 - GHS 482.36
+   Std Deviation: GHS 98.76
+   Trend: 📉 -4.50%
+   Items Tracked: 4
+
+💰 HOUSING
+   Average Price: GHS 4045.07
+   Price Range: GHS 1321.03 - GHS 12056.35
+   Std Deviation: GHS 2210.84
+   Trend: 📉 -4.37%
+   Items Tracked: 4
+
+💰 SHOPPING
+   Average Price: GHS 127.94
+   Price Range: GHS 23.56 - GHS 401.65
+   Std Deviation: GHS 80.65
+   Trend: 📉 -4.50%
+   Items Tracked: 4
+
+💰 TRANSPORTATION
+   Average Price: GHS 9.23
+   Price Range: GHS 0.89 - GHS 39.43
+   Std Deviation: GHS 8.17
+   Trend: 📉 -4.05%
+   Items Tracked: 5
+
+💰 UTILITIES
+   Average Price: GHS 62.26
+   Price Range: GHS 1.48 - GHS 231.61
+   Std Deviation: GHS 55.21
+   Trend: 📉 -4.40%
+   Items Tracked: 4
+
+================================================================================
+💵 AFFORDABILITY ANALYSIS
+================================================================================
+
+📍 Accra Central
+   Estimated Monthly Cost: GHS 22845.11
+   Affordability Ratio: 652.7% of average salary
+   Status: ⚠️ Challenging
+
+📍 Achimota
+   Estimated Monthly Cost: GHS 20111.92
+   Affordability Ratio: 574.6% of average salary
+   Status: ⚠️ Challenging
+
+📍 Adenta
+   Estimated Monthly Cost: GHS 16017.50
+   Affordability Ratio: 457.6% of average salary
+   Status: ⚠️ Challenging
+
+📍 Ashaiman
+   Estimated Monthly Cost: GHS 15503.99
+   Affordability Ratio: 443.0% of average salary
+   Status: ⚠️ Challenging
+
+📍 Cantonments
+   Estimated Monthly Cost: GHS 30801.78
+   Affordability Ratio: 880.1% of average salary
+   Status: ⚠️ Challenging
+
+📍 Dansoman
+   Estimated Monthly Cost: GHS 19452.55
+   Affordability Ratio: 555.8% of average salary
+   Status: ⚠️ Challenging
+
+📍 Kasoa
+   Estimated Monthly Cost: GHS 14849.65
+   Affordability Ratio: 424.3% of average salary
+   Status: ⚠️ Challenging
+
+📍 Madina
+   Estimated Monthly Cost: GHS 16394.76
+   Affordability Ratio: 468.4% of average salary
+   Status: ⚠️ Challenging
+
+📍 Osu
+   Estimated Monthly Cost: GHS 31899.20
+   Affordability Ratio: 911.4% of average salary
+   Status: ⚠️ Challenging
+
+📍 Tema
+   Estimated Monthly Cost: GHS 17167.70
+   Affordability Ratio: 490.5% of average salary
+   Status: ⚠️ Challenging
+
+================================================================================
+🏆 TIER COMPARISON ANALYSIS
+================================================================================
+
+🏘️  PREMIUM
+   Average Price: GHS 808.37
+   Neighborhoods: Osu, Cantonments
+   Count: 2
+
+🏘️  MID-RANGE
+   Average Price: GHS 508.05
+   Neighborhoods: Dansoman, Achimota
+   Count: 2
+
+🏘️  CENTRAL
+   Average Price: GHS 587.89
+   Neighborhoods: Accra Central
+   Count: 1
+
+🏘️  AFFORDABLE
+   Average Price: GHS 411.80
+   Neighborhoods: Tema, Madina, Adenta, Ashaiman, Kasoa
+   Count: 5
+
+💡 Key Insight:
+   Premium areas are 96.3% more expensive than affordable areas
+
+================================================================================
+📅 SEASONAL TREND ANALYSIS
+================================================================================
+   January      - GHS   523.91
+   February     - GHS   545.90
+   March        - GHS   560.40
+   April        - GHS   567.45
+   May          - GHS   563.59
+   June         - GHS   548.59
+   July         - GHS   526.76
+   August       - GHS   508.58
+   September    - GHS   492.41
+   October      - GHS   488.48
+   November     - GHS   496.99
+   December     - GHS   512.60
+
+💡 Seasonal Insights:
+   Highest: April (GHS 567.45)
+   Lowest: October (GHS 488.48)
+
+================================================================================
+💡 STRATEGIC RECOMMENDATIONS
+================================================================================
+
+1️⃣  Neighborhood Selection Strategy
+    → Choose affordable neighborhoods to save 49.1% on costs
+    → Affordable areas: Tema, Madina, Adenta, Ashaiman, Kasoa
+
+2️⃣  Budget Prioritization
+    → Housing: GHS 4045.07 (largest expense)
+    → Food: GHS 10.07
+    → Recommendation: Consider shared housing or suburban areas
+
+3️⃣  Seasonal Budget Planning
+    → Q4 (Oct-Dec) is -10.8% more expensive than Q2
+    → Plan extra budget for holiday season
+
+4️⃣  Cost Optimization Tips
+    → Use tro-tro (local transport) instead of taxis/Uber
+    → Shop at local markets for food (cheaper than supermarkets)
+    → Negotiate rent, especially in off-peak seasons
+
+✅ Analysis report saved to: analysis_report.json
+
+================================================================================
+✨ ANALYSIS COMPLETE!
+================================================================================
+
+📁 Generated Files:
+   • analysis_report.json - Comprehensive analysis data
+   • ghana_cost_of_living.csv - Raw dataset
+   • summary_statistics.json - Statistical summary
+   • monthly_budgets.json - Budget estimates

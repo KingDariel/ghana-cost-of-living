@@ -1,0 +1,162 @@
+[
+  {
+    "neighborhood": "Osu",
+    "tier": "premium",
+    "monthly_breakdown": {
+      "Housing": 3125.2412500000005,
+      "Food": 1621.7665,
+      "Transportation": 42.55,
+      "Utilities": 9270.130000000001,
+      "Healthcare": 211.38604166666673,
+      "Entertainment": 88.04125,
+      "Education": 1245.0027083333332,
+      "Shopping": 198.98104166666667
+    },
+    "total_monthly": 15803.1,
+    "total_annual": 189637.19
+  },
+  {
+    "neighborhood": "Cantonments",
+    "tier": "premium",
+    "monthly_breakdown": {
+      "Housing": 3049.16625,
+      "Food": 1562.6156999999998,
+      "Transportation": 41.375,
+      "Utilities": 9016.48,
+      "Healthcare": 203.20375,
+      "Entertainment": 84.76991666666666,
+      "Education": 1203.5378125,
+      "Shopping": 191.24822916666665
+    },
+    "total_monthly": 15352.4,
+    "total_annual": 184228.76
+  },
+  {
+    "neighborhood": "Accra Central",
+    "tier": "central",
+    "monthly_breakdown": {
+      "Housing": 2242.3958333333335,
+      "Food": 1159.4089999999999,
+      "Transportation": 30.675000000000004,
+      "Utilities": 6650.38,
+      "Healthcare": 152.59989583333333,
+      "Entertainment": 62.369749999999996,
+      "Education": 897.8186458333333,
+      "Shopping": 142.56229166666665
+    },
+    "total_monthly": 11338.21,
+    "total_annual": 136058.52
+  },
+  {
+    "neighborhood": "Tema",
+    "tier": "affordable",
+    "monthly_breakdown": {
+      "Housing": 1670.7195833333333,
+      "Food": 865.1858,
+      "Transportation": 23.05,
+      "Utilities": 5004.98,
+      "Healthcare": 112.91885416666666,
+      "Entertainment": 47.17733333333334,
+      "Education": 668.5110416666666,
+      "Shopping": 108.10947916666667
+    },
+    "total_monthly": 8500.65,
+    "total_annual": 102007.83
+  },
+  {
+    "neighborhood": "Madina",
+    "tier": "affordable",
+    "monthly_breakdown": {
+      "Housing": 1606.4825,
+      "Food": 832.1102,
+      "Transportation": 21.89166666666667,
+      "Utilities": 4763.950000000001,
+      "Healthcare": 109.01572916666669,
+      "Entertainment": 45.20358333333333,
+      "Education": 645.7251041666667,
+      "Shopping": 102.14791666666666
+    },
+    "total_monthly": 8126.53,
+    "total_annual": 97518.32
+  },
+  {
+    "neighborhood": "Adenta",
+    "tier": "affordable",
+    "monthly_breakdown": {
+      "Housing": 1557.5270833333332,
+      "Food": 807.2003,
+      "Transportation": 21.233333333333334,
+      "Utilities": 4671.05,
+      "Healthcare": 105.97500000000002,
+      "Entertainment": 44.069583333333334,
+      "Education": 624.3602083333334,
+      "Shopping": 100.09291666666667
+    },
+    "total_monthly": 7931.51,
+    "total_annual": 95178.1
+  },
+  {
+    "neighborhood": "Dansoman",
+    "tier": "mid-range",
+    "monthly_breakdown": {
+      "Housing": 1883.10625,
+      "Food": 984.5193999999999,
+      "Transportation": 26.125000000000004,
+      "Utilities": 5695.15,
+      "Healthcare": 129.01510416666667,
+      "Entertainment": 53.36925,
+      "Education": 755.6891666666667,
+      "Shopping": 121.21979166666665
+    },
+    "total_monthly": 9648.19,
+    "total_annual": 115778.33
+  },
+  {
+    "neighborhood": "Achimota",
+    "tier": "mid-range",
+    "monthly_breakdown": {
+      "Housing": 1969.7116666666668,
+      "Food": 1014.7612999999999,
+      "Transportation": 26.86666666666667,
+      "Utilities": 5885.400000000001,
+      "Healthcare": 132.72927083333335,
+      "Entertainment": 55.43566666666666,
+      "Education": 784.8972916666665,
+      "Shopping": 125.42031249999998
+    },
+    "total_monthly": 9995.22,
+    "total_annual": 119942.67
+  },
+  {
+    "neighborhood": "Ashaiman",
+    "tier": "affordable",
+    "monthly_breakdown": {
+      "Housing": 1532.5266666666666,
+      "Food": 786.1087999999999,
+      "Transportation": 20.675000000000004,
+      "Utilities": 4490.07,
+      "Healthcare": 103.39635416666668,
+      "Entertainment": 42.61741666666667,
+      "Education": 609.1516666666666,
+      "Shopping": 96.87229166666668
+    },
+    "total_monthly": 7681.42,
+    "total_annual": 92177.02
+  },
+  {
+    "neighborhood": "Kasoa",
+    "tier": "affordable",
+    "monthly_breakdown": {
+      "Housing": 1447.795,
+      "Food": 753.7168999999999,
+      "Transportation": 19.716666666666665,
+      "Utilities": 4323.96,
+      "Healthcare": 99.13145833333333,
+      "Entertainment": 40.73266666666667,
+      "Education": 578.9040624999999,
+      "Shopping": 92.70895833333333
+    },
+    "total_monthly": 7356.67,
+    "total_annual": 88279.99
+  }
+]
