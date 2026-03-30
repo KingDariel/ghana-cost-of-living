@@ -2,11 +2,11 @@
 
 A comprehensive data analysis project examining cost of living trends across Accra neighborhoods, providing insights into housing, food, transportation, and other essential expenses.
 
-**🎯 Project Purpose:** Analyze real-world local economic data to help individuals and families understand affordability, make informed decisions about where to live, and optimize their budgets.
+** Project Purpose:** Analyze real-world local economic data to help individuals and families understand affordability, make informed decisions about where to live, and optimize their budgets.
 
 ---
 
-## 📊 Project Overview
+##  Project Overview
 
 This project analyzes **9,600+ data points** covering:
 - **10 Accra neighborhoods** (Osu, Cantonments, Accra Central, Tema, Madina, Adenta, Dansoman, Achimota, Ashaiman, Kasoa)
@@ -27,18 +27,18 @@ This project analyzes **9,600+ data points** covering:
 
 ---
 
-## 🏘️ Neighborhood Tiers
+##  Neighborhood Tiers
 
-### 💎 Premium Tier
+###  Premium Tier
 - **Osu** - GHS 822.61 average (expat-friendly, modern amenities)
 - **Cantonments** - GHS 794.14 average (diplomatic area, upscale)
 
-### 🏢 Mid-Range Tier
+###  Mid-Range Tier
 - **Accra Central** - GHS 587.89 average (business hub)
 - **Achimota** - GHS 517.29 average (residential, developing)
 - **Dansoman** - GHS 498.81 average (mixed residential)
 
-### 💰 Affordable Tier
+###  Affordable Tier
 - **Tema** - GHS 442.04 average (industrial, accessible)
 - **Madina** - GHS 423.05 average (suburban, growing)
 - **Adenta** - GHS 412.63 average (suburban, quiet)
@@ -47,7 +47,7 @@ This project analyzes **9,600+ data points** covering:
 
 ---
 
-## 💡 Strategic Insights
+##  Strategic Insights
 
 ### 1. Housing Dominates Budget
 Housing costs average **GHS 4,045 per month** and account for approximately 60% of total living expenses. This is the most critical factor in affordability decisions.
@@ -74,7 +74,7 @@ Education is the second-largest expense category:
 
 ---
 
-## 📁 Project Files
+##  Project Files
 
 ### Data Generation & Analysis
 - **`generate_ghana_data.py`** - Generates realistic dataset based on 2024-2025 market research
@@ -93,7 +93,7 @@ Education is the second-largest expense category:
 
 ---
 
-## 🎯 Use Cases
+##  Use Cases
 
 ### For Job Seekers
 - Understand cost of living before accepting a job offer in Accra
@@ -117,7 +117,7 @@ Education is the second-largest expense category:
 
 ---
 
-## 💰 Sample Budget Estimates
+##  Sample Budget Estimates
 
 ### Monthly Budget for Single Person (Affordable Neighborhood - Kasoa)
 | Category | Cost |
@@ -149,7 +149,7 @@ Education is the second-largest expense category:
 
 ---
 
-## 📊 How to Use This Project
+##  How to Use This Project
 
 ### 1. Explore the Data
 ```bash
@@ -181,7 +181,7 @@ Open the interactive dashboard (when deployed) to visualize:
 
 ---
 
-## 🔍 Methodology
+##  Methodology
 
 ### Data Collection
 - Based on 2024-2025 market research from:
@@ -206,7 +206,7 @@ Open the interactive dashboard (when deployed) to visualize:
 
 ---
 
-## 💡 Key Recommendations
+##  Key Recommendations
 
 ### 1. Neighborhood Selection Strategy
 **Recommendation:** Choose affordable neighborhoods (Tema, Madina, Adenta) to save 49.1% on costs.
@@ -243,7 +243,7 @@ Open the interactive dashboard (when deployed) to visualize:
 
 ---
 
-## 🎓 Skills Demonstrated
+##  Skills Demonstrated
 
 This project showcases:
 - **Data Analysis:** Multi-dimensional analysis of complex datasets
@@ -255,7 +255,7 @@ This project showcases:
 
 ---
 
-## 📈 Future Enhancements
+##  Future Enhancements
 
 ### Planned Features
 - Interactive dashboard with filters and drill-downs
@@ -274,7 +274,7 @@ This project showcases:
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 This is a portfolio project demonstrating data analysis skills. If you'd like to:
 - **Improve the analysis:** Submit suggestions for better insights
@@ -284,13 +284,13 @@ This is a portfolio project demonstrating data analysis skills. If you'd like to
 
 ---
 
-## 📝 License
+##  License
 
 This project is open source and available for educational and research purposes.
 
 ---
 
-## 👤 About
+##  About
 
 **Created:** March 2026  
 **Purpose:** Demonstrate data analysis, business intelligence, and local problem-solving skills  
@@ -308,7 +308,7 @@ This project is open source and available for educational and research purposes.
 
 ---
 
-## 📧 Questions?
+##  Questions?
 
 For questions about this project:
 - Review the analysis files (JSON format)
@@ -317,4 +317,4 @@ For questions about this project:
 
 ---
 
-**🎯 Key Takeaway:** Understanding cost of living is essential for making informed decisions about where to live, work, and invest in Ghana. This project provides the data and insights needed to make those decisions wisely.
+** Key Takeaway:** Understanding cost of living is essential for making informed decisions about where to live, work, and invest in Ghana. This project provides the data and insights needed to make those decisions wisely.
